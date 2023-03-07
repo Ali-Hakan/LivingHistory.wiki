@@ -9,8 +9,6 @@ There were two cinemas in the area, one of which was an outdoor cinema. The afte
 
 ### Elicitation Questions
 * How can a memory application help improve memory retention and recall?
-* What features could a memory application include to aid memory, and what are some examples?
-* How can a memory application cater to users of different ages to help maintain memory as they age?
 * Can a memory application be designed to help users remember emotional events more vividly, and how?
 * What role can a memory application play in promoting healthy sleep habits and memory consolidation?
 * How can a memory application help users transfer memories from short-term to long-term memory storage?
@@ -18,7 +16,6 @@ There were two cinemas in the area, one of which was an outdoor cinema. The afte
 
 ### Draft Requirements
 * The memory application should include features that aid memory retention and recall, such as memory exercises, daily reminders, and note-taking tools.
-* The memory application should be designed with different age groups in mind, with features that cater to the needs of both younger and older users.
 * The memory application should include features that help users remember emotional events more vividly, such as voice memos or photo/video memory aids.
 * The memory application should include features that promote healthy sleep habits, such as a sleep tracker and a smart alarm clock that wakes the user up during a light sleep cycle.
 * The memory application should include features that facilitate the transfer of memories from short-term to long-term memory storage, such as spaced repetition and memory consolidation exercises.

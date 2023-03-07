@@ -3,7 +3,7 @@
 
 Doğan moved to Gayrettepe in 1968 and has resided there for over 50 years. At that time, highways and cars were scarce, and it was common to see children playing soccer on the streets.
 
-The biscuit factory in the vicinity emitted a unique aroma that was not only pleasant for children but also for adults. Buses were infrequent, with limited stops, particularly beyond Şişli Cami, where few settlements existed. This location marked a turning point for buses. The cliche _"Here was mulberry field."_ was a, contrast to what is thought, literally accurate description of the area. Beyond Şişli, wildlife roamed free, and during winter, jackals were often spotted searching for food near settlements. Despite this, the area was lively, thanks to Ali Samiyen and his supporters, who attended as spectators.
+The biscuit factory in the vicinity emitted a unique aroma that was not only pleasant for children but also for adults. Buses were infrequent, with limited stops, particularly beyond Şişli Mosque, where few settlements existed. This location marked a turning point for buses. The cliche _"Here was mulberry field."_, contrast to what is thought, was literally an accurate description of the area. Beyond Şişli, wildlife roamed free, and during winter, jackals were often spotted searching for food near settlements. Despite this, the area was lively, thanks to Ali Samiyen and his supporters, who attended as spectators.
 
 There were two cinemas in the area, one of which was an outdoor cinema. The afternoon ticket price was 150 cents, and the evening ticket was 300 cents. Although this may seem like a low amount today, it was a significant sum during that time. Going to the cinema was considered a luxurious activity that could not be afforded frequently.
 

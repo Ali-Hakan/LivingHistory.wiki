@@ -1,5 +1,5 @@
 ## Living Memories
-### Story: How life used to be in Gayrettepe in the 80's.
+### Story: How life used to be in Gayrettepe in the 70's.
 
 Doğan moved to Gayrettepe in 1968 and has resided there for over 50 years. At that time, highways and cars were scarce, and it was common to see children playing soccer on the streets.
 

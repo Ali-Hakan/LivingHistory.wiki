@@ -12,12 +12,9 @@ There were two cinemas in the area, one of which was an outdoor cinema. The afte
 * Can a memory application be designed to help users remember emotional events more vividly, and how?
 * What role can a memory application play in promoting healthy sleep habits and memory consolidation?
 * How can a memory application help users transfer memories from short-term to long-term memory storage?
-* Can a memory application help users reduce stress-related memory loss, and how?
 
 ### Draft Requirements
 * The memory application should include features that aid memory retention and recall, such as memory exercises, daily reminders, and note-taking tools.
 * The memory application should include features that help users remember emotional events more vividly, such as voice memos or photo/video memory aids.
 * The memory application should include features that promote healthy sleep habits, such as a sleep tracker and a smart alarm clock that wakes the user up during a light sleep cycle.
 * The memory application should include features that facilitate the transfer of memories from short-term to long-term memory storage, such as spaced repetition and memory consolidation exercises.
-* The memory application should include features that help users reduce stress-related memory loss, such as relaxation exercises and guided meditation.
-* The memory application should be customizable and provide personalized training to help users improve their memory, such as personalized memory games and memory exercises based on the user's strengths and weaknesses.

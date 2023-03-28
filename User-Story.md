@@ -18,3 +18,5 @@ There were two cinemas in the area, one of which was an outdoor cinema. The afte
 * The memory application should include features that help users remember emotional events more vividly, such as voice memos or photo/video memory aids.
 * The memory application should include features that promote healthy sleep habits, such as a sleep tracker and a smart alarm clock that wakes the user up during a light sleep cycle.
 * The memory application should include features that facilitate the transfer of memories from short-term to long-term memory storage, such as spaced repetition and memory consolidation exercises.
+
+**These requirements do not represent the ones that the app shall have.**

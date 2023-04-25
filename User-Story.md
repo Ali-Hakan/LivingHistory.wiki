@@ -19,4 +19,4 @@ There were two cinemas in the area, one of which was an outdoor cinema. The afte
 * The memory application should include features that promote healthy sleep habits, such as a sleep tracker and a smart alarm clock that wakes the user up during a light sleep cycle.
 * The memory application should include features that facilitate the transfer of memories from short-term to long-term memory storage, such as spaced repetition and memory consolidation exercises.
 
-**These requirements do not represent the ones that the app shall have.**
+**These requirements do not accurately represent the features that the app should have.**
